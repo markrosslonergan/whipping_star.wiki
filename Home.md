@@ -1,0 +1,1 @@
+`pgprof -o [executable]`
